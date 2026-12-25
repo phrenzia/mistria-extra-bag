@@ -1,0 +1,6 @@
+# The bag window: seven slots across, on the mod's own picture.
+[inventory.storage.28]
+	storage_x = 20
+	backpack_x = -20
+	backplate = "spr_extrabag_backplate"
+	rows = 7

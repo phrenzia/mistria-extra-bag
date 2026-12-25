@@ -1,0 +1,6 @@
+[meta_properties]
+asset_kind = "Animation"
+
+[asset_properties]
+frame_size = [192, 141]
+atlas = "UI"
